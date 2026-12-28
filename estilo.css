@@ -67,3 +67,10 @@ footer{background:var(--musgo);color:#fff;padding:36px 0 40px}footer .c{display:
 @media(max-width:820px){.pasos{grid-template-columns:minmax(0,1fr);gap:0}.foco{top:0;height:auto;background:var(--bosque);padding:64px 0 14px;z-index:1;justify-self:center;width:100%}.foco canvas{width:320px;height:240px;margin:0 auto}.pasos li{min-height:58vh;justify-content:flex-start;padding-top:24px}.nace{padding-top:76px}.taller,#secreta{padding-top:76px}.pistas{grid-template-columns:minmax(0,1fr)}.epocas b{min-width:150px}.elige,.jefes,.juego,.consola{padding-top:72px}}
 @media(max-width:820px){.rotulo{gap:16px}.rotulo .botones{gap:14px 18px}.cielo .boton{padding-left:20px;padding-right:20px}}
 @media(prefers-reduced-motion:reduce){#brinda{transition:none}}
+/* probadores */
+.cielo.busco{height:max(680px,min(92svh,780px))}.busco .rotulo{margin-top:clamp(16px,4vh,40px);gap:14px}.cielo.busco .rotulo h1 img{width:min(360px,76%)}
+.rotulo h1 span{display:block;width:fit-content;margin:22px auto 0;padding:6px 22px 12px;background:var(--noche);font-size:40px;line-height:50px;color:var(--oro);text-wrap:balance}.busco .rotulo p{background:var(--noche);padding:6px 18px 10px;text-shadow:none;margin-top:-14px}.busco .botones{margin-top:8px}
+.beta{background:var(--hielo);color:var(--noche);padding:72px 0 80px}.tres{list-style:none;margin:36px 0 0;padding:0;counter-reset:n;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 44px}.tres li{counter-increment:n}
+.tres li:before{content:counter(n);display:block;width:56px;height:56px;line-height:52px;font-size:40px;text-align:center;background:var(--oro);box-shadow:inset 0 -6px #c98f1c,0 -4px var(--noche),0 4px var(--noche),4px 0 var(--noche),-4px 0 var(--noche);margin:0 0 22px 4px}.tres h3{font-size:30px;line-height:40px;margin-bottom:6px}
+.juego dl{margin:30px 0 0;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}.juego dt{color:var(--musgo);font-size:inherit}.juego dd{margin:4px 0 0}.juego dl+.botones{margin-top:40px}
+@media(max-width:820px){.rotulo h1 span{font-size:30px;line-height:40px}.beta{padding:52px 0 56px}.tres,.juego dl{grid-template-columns:minmax(0,1fr)}}
